@@ -1,0 +1,47 @@
+name: BLAZESMP
+version: 1.0.0
+main: com.ayush.blazesmp.BLAZESMP
+api-version: "26.1.2"
+author: Ayush
+softdepend: [Vault, EssentialsX, LuckPerms, PlaceholderAPI]
+
+commands:
+  lands:
+    description: Manage your lands, warps, and storage
+    aliases: [land, l]
+  bank:
+    description: Manage your land bank
+  cf:
+    description: Play coinflip
+    aliases: [coinflip]
+  duel:
+    description: Duel another player
+  ban:
+    description: Ban a player
+  mute:
+    description: Mute a player
+  ban-ip:
+    description: Ban an IP address or player IP
+  mute-ip:
+    description: Mute an IP address or player IP
+  warn:
+    description: Warn a player
+
+permissions:
+  blazesmp.claims.20:
+    default: true
+  blazesmp.storage.1:
+    default: true
+  blazesmp.admin.ban:
+    default: op
+  blazesmp.admin.mute:
+    default: op
+  blazesmp.admin.banip:
+    default: op
+  blazesmp.admin.muteip:
+    default: op
+  blazesmp.admin.warn:
+    default: op
+  blazesmp.reload:
+    default: op
+    
